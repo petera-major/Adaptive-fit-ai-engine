@@ -29,25 +29,31 @@ The goal is to illustrate how machine reasoning, evaluation systems, and languag
 
 # Core Concept
 
-The Adaptive Fitness AI Engine uses a feedback loop architecture to continuously improve workout recommendations.
-
-User Behavior Input  
-↓  
-Behavior Tracking  
-↓  
-State Evaluation Engine  
-↓  
-Decision Layer  
-↓  
-LLM Planning Engine  
-↓  
-Updated Training Plan  
-↓  
-User Feedback  
-↓  
-Loop Repeats
-
-This approach enables the system to behave more like an adaptive coach rather than a static program.
+```
+User Behavior Input
+        │
+        ▼
+┌─────────────────────┐
+│  State Engine       │  ← Deterministic (no LLM)
+│  Consistency Score  │
+│  Fatigue Score      │
+│  Recovery Score     │
+└────────┬────────────┘
+        │
+        ▼
+┌─────────────────────┐
+│  Decision Layer     │
+│  deload / maintain  │
+│  ramp / rebuild     │
+└────────┬────────────┘
+        │
+        ▼
+┌─────────────────────┐
+│  LLM Planning Layer │  ← GPT-4.1-mini
+│  7-day plan         │
+│  Coaching message   │
+└─────────────────────┘
+```
 
 ---
 
