@@ -114,12 +114,14 @@ Once consistency improves and fatigue decreases, the system may gradually **incr
 
 ## Tech Stack
 
-Python  
-FastAPI  
-OpenAI API  
-LangChain  
-SQLite  
-Docker  
+| Layer | Technology |
+|-------|-----------|
+| API | FastAPI + Uvicorn |
+| AI | OpenAI GPT-4.1-mini via LangChain |
+| Memory | SQLChatMessageHistory (SQLite) |
+| Validation | Pydantic v2 |
+| Containers | Docker + Docker Compose |
+| CI | GitHub Actions |
 
 # Author
 
