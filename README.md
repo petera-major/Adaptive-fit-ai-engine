@@ -1,3 +1,8 @@
+![CI](https://github.com/petera-major/Adaptive-fit-ai-engine/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![FastAPI](https://img.shields.io/badge/FastAPI-green?logo=fastapi)
+![Docker](https://img.shields.io/badge/Docker-Supported-blue?logo=docker)
+
 # Adaptive Fitness AI Engine
 
 An intelligent AI system that dynamically recalibrates plans using behavioral feedback loops and machine reasoning.
